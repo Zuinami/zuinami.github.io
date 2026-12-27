@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>หาหน้านี้ไม่เจอ · Zuinami Studio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/img/zuinami.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/motion.js"></script>
+</head>
+<body>
+<header class="bar"><div class="bar-in"><a class="brand" href="/"><img src="/img/bubble.svg" alt="" width="32" height="32">Zuinami</a></div></header>
+<main class="hero lost" id="hero">
+  <canvas class="sea back" aria-hidden="true"></canvas>
+  <div class="shell hero-in">
+    <p class="lead enter" style="--e:0" data-en="Can't find that page">หาหน้านี้ไม่เจอ</p>
+    <div class="hero-side">
+      <p class="say soft enter" style="--e:1" data-en="The link may have a typo, or the page has moved. The bubble still works, though.">ลิงก์อาจพิมพ์ผิด หรือหน้านี้ย้ายไปแล้ว <span class="nb">แต่ฟองยังเล่นได้นะ</span></p>
+      <p class="row enter" style="--e:2"><a class="pill ink" href="/" data-en="Back to home">กลับหน้าแรก</a></p>
+    </div>
+  </div>
+  <h1 class="giant" aria-label="404">404</h1>
+  <canvas class="sea front" aria-hidden="true"></canvas>
+  <button class="grab" type="button" aria-label="ฟองของ Zuinami กดเพื่อโยน"></button>
+  <p class="hint enter" style="--e:12"><span data-en="Throw the bubble, or tap the pink scale">ลองโยนฟอง หรือแตะเกล็ดสีชมพู</span><button type="button" data-motion="on" data-en="Your device has animations off. Tap to play them">เครื่องคุณปิดแอนิเมชันไว้ แตะเพื่อเปิด</button></p>
+</main>
+<script>if (document.documentElement.lang === 'en') document.querySelectorAll('[data-en]').forEach(e => { e.textContent = e.dataset.en; });</script>
+<script src="/sea.js"></script>
+<script>Zui.hero(document.querySelector('#hero'));</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="th" data-solid>
+<head>
+<meta charset="utf-8">
+<title>Zuinami Studio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Zuinami เป็นสตูดิโอเล็ก ๆ จากไทย เราทำเว็บ บอท Discord และโปรแกรม">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zuinami Studio">
+<meta property="og:description" content="เราทำเว็บ ทำบอท แล้วก็ทำโปรแกรม">
+<link rel="canonical" href="https://zuinami.github.io/">
+<meta property="og:url" content="https://zuinami.github.io/">
+<meta property="og:image" content="https://zuinami.github.io/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/zuinami.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="motion.js"></script>
+</head>
+<body>
+<a class="skip" href="#studio" data-en="Skip to content">ข้ามไปที่เนื้อหา</a>
+
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="#top"><svg class="mark" viewBox="56 56 400 400" width="32" height="32" aria-hidden="true"><clipPath id="mc"><circle cx="256" cy="256" r="170"/></clipPath><circle cx="256" cy="256" r="194" fill="#eaf6ff"/><circle cx="256" cy="256" r="170" fill="#8fd3f7"/><g clip-path="url(#mc)"><g id="tide"><path d="M-160 286Q-105 226-44 286T77 286T198 286T319 286T440 286T561 286V760H-160Z" fill="#fff" opacity=".9"/><path d="M-160 246Q-105 197-44 246T77 246T198 246T319 246T440 246T561 246" fill="none" stroke="#fff" stroke-width="15"/></g></g><g fill="#fff" opacity=".85"><circle cx="180" cy="155" r="21"/><circle cx="222" cy="125" r="11"/></g></svg>Zuinami</a>
+  <div class="tools">
+    <button class="round" id="theme" type="button" aria-label="สลับธีมสว่างและมืด" data-en-label="Switch light and dark theme">
+      <svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.6 14.9A9 9 0 0 1 9.1 3.4a.8.8 0 0 0-1-1A10.2 10.2 0 1 0 21.6 15.9a.8.8 0 0 0-1-1Z"/></svg>
+    </button>
+    <div class="lang" role="group" aria-label="ภาษา" data-en-label="Language">
+      <button type="button" data-lang="th" aria-pressed="true" aria-label="ภาษาไทย">TH</button><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <button class="round" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="เมนู" data-en-label="Menu">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="menu" aria-label="เมนูหลัก" data-en-label="Main menu">
+    <a href="#studio" data-en="Studio">สตูดิโอ</a>
+    <a href="#work" data-en="What we make">เราทำอะไร</a>
+    <a href="#name" data-en="The name">ที่มาของชื่อ</a>
+    <a href="#founder" data-en="Founder">ผู้ก่อตั้ง</a>
+    <a href="#contact" data-en="Contact">ติดต่อ</a>
+  </nav>
+</div></header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <canvas class="solid" aria-hidden="true"></canvas>
+    <canvas class="sea back" aria-hidden="true"></canvas>
+    <div class="shell hero-in">
+      <p class="lead enter" style="--e:0" data-en="We make websites, bots and apps"><span class="nb">เราทำเว็บ ทำบอท</span> <span class="nb">แล้วก็ทำโปรแกรม</span></p>
+      <div class="hero-side">
+        <p class="say soft enter" style="--e:1" data-en="Zuinami is a small studio from Thailand. Almost everything here reacts when you tap it, so go ahead.">Zuinami เป็นสตูดิโอเล็ก&nbsp;ๆ จากไทย <span class="nb">หน้านี้แตะเล่นได้เกือบทุกอย่าง</span> <span class="nb">ลองดูได้เลย</span></p>
+        <p class="row enter" style="--e:2"><a class="pill ink" href="#studio" data-en="Get to know us">รู้จักเรา</a><a class="pill line" href="https://github.com/Zuinami">GitHub</a></p>
+      </div>
+    </div>
+    <h1 class="giant" id="giant" aria-label="Zuinami Studio">Zuinami</h1>
+    <canvas class="sea front" aria-hidden="true"></canvas>
+    <button class="grab" id="grab" type="button" aria-label="ฟองของ Zuinami กดเพื่อโยน" data-en-label="The Zuinami bubble, press to throw it"></button>
+    <p class="hint enter" style="--e:12"><span data-en="Try the letters, the bubble or the pink scale">ลองแตะตัวอักษร ฟอง <span class="nb">หรือเกล็ดสีชมพู</span></span><button type="button" data-motion="on" data-en="Your device has animations off. Tap to play them">เครื่องคุณปิดแอนิเมชันไว้ แตะเพื่อเปิด</button></p>
+  </section>
+
+  <section class="shell sect" id="studio">
+    <div class="about">
+      <div>
+        <h2 class="rise"><span class="nb" data-en="Hi, we're Zuinami">สวัสดี เราคือ Zuinami</span></h2>
+        <p class="tell up"><span data-en="Started by"></span> <a href="#founder">Nattapat2871</a><span data-en=". Our">&nbsp;เป็นคนเริ่ม</span> <span class="nb"><span data-en="">แล้วเปิด</span> <a href="https://github.com/Zuinami">GitHub</a><span data-en=" opened"> ของสตูดิโอ</span></span> <span class="nb" data-en="on 12 December 2026.">เมื่อ 12 ธันวาคม 2026</span></p>
+        <p class="say soft up" data-en="We're still moving our older work over, so there's not much to see yet. Check back soon.">งานเก่ากำลังทยอยย้ายเข้ามา <span class="nb">ตอนนี้เลยยังไม่ค่อยมีอะไรให้ดู</span> <span class="nb">ไว้แวะมาดูใหม่นะ</span></p>
+      </div>
+      <div class="mark3 up"><canvas id="mark" aria-hidden="true"></canvas><p class="soft" data-en="Spin it, or tap to make a splash">จับหมุนได้ แตะแล้วน้ำกระเพื่อม</p></div>
+    </div>
+  </section>
+
+  <section class="sect" id="work">
+    <div class="shell">
+      <h2 class="rise"><span data-en="What we make">เราทำอะไรบ้าง</span></h2>
+      <ul class="kinds">
+        <li data-mood="calm"><h3 data-play="tidy" data-en="Websites">เว็บ</h3><p class="say soft up" data-en="Both the pages you see and the system behind them.">ทำเองทั้งหน้าเว็บ<span class="nb">และระบบหลังบ้าน</span></p></li>
+        <li data-mood="lively"><h3 data-play="hop" data-en="Discord bots">บอท Discord</h3><p class="say soft up" data-en="Music, roles and keeping spam out.">เปิดเพลง แจกยศ กันสแปม</p></li>
+        <li data-mood="pink"><h3 data-play="pop" data-en="Apps">โปรแกรม</h3><p class="say soft up" data-en="For your PC, made for Minecraft players.">ใช้บนคอม <span class="nb">ทำมาให้คนเล่น Minecraft</span></p></li>
+      </ul>
+    </div>
+    <canvas id="flow" aria-hidden="true"></canvas>
+  </section>
+
+  <section class="shell sect" id="name">
+    <h2 class="rise"><span class="nb" data-en="Zuinami means">Zuinami แปลว่า</span> <span class="nb" data-en="lucky wave">คลื่นนำโชค</span></h2>
+    <div class="names">
+      <p class="up"><b lang="en" data-play="shine">Zui</b><span class="say" data-en="lucky">มงคล</span></p>
+      <p class="up"><b lang="en" data-play="wave">nami</b><span class="say" data-en="wave">คลื่น</span></p>
+      <p class="say soft up" data-en="Two Japanese words put together. Say it zoo&nbsp;ee&nbsp;nah&nbsp;mee.">คำญี่ปุ่นสองคำต่อกัน <span class="nb">อ่านว่า ซุย-นา-มิ</span></p>
+    </div>
+    <div class="make up">
+      <canvas id="make" aria-hidden="true"></canvas>
+      <div class="make-bar">
+        <span data-en="Bubble">ฟอง</span>
+        <input id="fold" type="range" min="0" max="100" value="100" aria-label="ซ้อนฟองจนเป็นคลื่น" data-en-label="Stack the bubbles into waves">
+        <span data-en="Wave">คลื่น</span>
+      </div>
+    </div>
+    <p class="say cap soft up" data-en="Drag the slider and the bubbles from our logo stack up into seigaiha, a traditional Japanese wave pattern. Every wave on this site is made the same way.">ลองลากแถบดู ฟองจากโลโก้ของเรา<span class="nb">จะซ้อนกันจนเป็นลายเซไกฮะ</span> <span class="nb">ลายคลื่นดั้งเดิมของญี่ปุ่น</span> <span class="nb">คลื่นทั้งเว็บนี้</span><span class="nb">ก็ทำจากฟองแบบเดียวกัน</span></p>
+  </section>
+
+  <section class="shell sect" id="founder">
+    <h2 class="rise"><span data-en="Who started it">คนที่เริ่มสตูดิโอนี้</span></h2>
+    <div class="up"><div class="boss" data-state="wait"><div class="boss-tilt">
+      <div class="boss-pic" aria-hidden="true"><img id="wall" src="img/banner.webp" data-hash="a_f078d8004ea380372d10cf3990a2e82f" alt="" width="496" height="318" loading="lazy"><div class="orb"><img id="face" src="img/avatar.webp" data-hash="a_85e62e0ab5d079b2daa0532ac5d45ce5" alt="" width="160" height="160" loading="lazy"><i></i></div></div>
+      <div class="boss-in">
+        <h3>Nattapat2871</h3>
+        <p class="say soft" data-en="Studies IT, and has been building websites, bots and apps since 2022.">ตอนนี้เรียนไอทีอยู่ <span class="nb">ส่วนเว็บ บอท กับโปรแกรม</span> <span class="nb">ทำมาตั้งแต่ปี 2022</span></p>
+        <p class="row"><a class="pill ink" href="https://nattapat2871.me/">nattapat2871.me</a><a class="pill line" href="https://github.com/Nattapat2871">GitHub</a></p>
+      </div>
+      <div class="live">
+        <p class="live-now"><i class="dot"></i><b id="state" role="status">กำลังเชื่อมต่อ</b><span class="soft" id="who">@nattapat2871</span></p>
+        <p><span id="doing"></span> <span class="soft" id="since"></span></p><p class="soft" id="more"></p>
+        <p class="soft small" id="from"></p>
+      </div>
+      </div><canvas class="boss-sea" aria-hidden="true"></canvas>
+    </div></div>
+  </section>
+
+  <section class="shell sect" id="contact">
+    <h2 class="rise"><span class="nb" data-en="Want to talk?">มีอะไรอยากคุย</span> <span class="nb" data-en="Say hi.">ทักมาได้เลย</span></h2>
+    <div class="end up">
+      <p class="say soft" data-en="All the ways to reach us are on Nattapat2871's site.">ช่องทางติดต่อทั้งหมดอยู่ในเว็บของ Nattapat2871 <span class="nb">กดไปได้เลย</span></p>
+      <p class="row"><a class="pill ink" href="https://nattapat2871.me/#contact" data-en="Contact page">ไปหน้าติดต่อ</a><a class="pill line" href="https://github.com/Zuinami">GitHub</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="shell">
+  <canvas id="word" aria-hidden="true"></canvas>
+  <div class="foot soft"><span>© 2026 Zuinami Studio</span><a href="https://github.com/Zuinami">GitHub</a><a href="https://nattapat2871.me/">nattapat2871.me</a><button type="button" data-motion="flip">ปิดแอนิเมชัน</button></div>
+</footer>
+
+<div id="flood" aria-hidden="true"><canvas></canvas><p></p></div>
+<script src="sea.js"></script>
+<script src="app.js"></script>
+<script src="founder.js" data-optional></script>
+</body>
+</html>

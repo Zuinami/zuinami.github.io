@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zuinami.github.io/sitemap.xml
